@@ -57,6 +57,7 @@
 ## Math
 |  |
 | ------- |
+| [0263-ugly-number](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0263-ugly-number) |
 | [0412-fizz-buzz](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0412-fizz-buzz) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0509-fibonacci-number](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0509-fibonacci-number) |
