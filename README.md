@@ -134,6 +134,7 @@
 | [0495-teemo-attacking](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0498-diagonal-traverse) |
+| [0506-relative-ranks](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0523-continuous-subarray-sum) |
 | [0724-find-pivot-index](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0877-stone-game) |
@@ -277,6 +278,7 @@
 | [0435-non-overlapping-intervals](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0506-relative-ranks](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0506-relative-ranks) |
 | [0905-sort-array-by-parity](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0905-sort-array-by-parity) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 | [1329-sort-the-matrix-diagonally](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1329-sort-the-matrix-diagonally) |
@@ -381,6 +383,7 @@
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0347-top-k-frequent-elements) |
+| [0506-relative-ranks](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0506-relative-ranks) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 ## Game Theory
 |  |
