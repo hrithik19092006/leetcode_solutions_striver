@@ -137,6 +137,7 @@
 | [0506-relative-ranks](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0506-relative-ranks) |
 | [0523-continuous-subarray-sum](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0523-continuous-subarray-sum) |
 | [0575-distribute-candies](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0575-distribute-candies) |
+| [0682-baseball-game](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0682-baseball-game) |
 | [0724-find-pivot-index](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0724-find-pivot-index) |
 | [0877-stone-game](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0877-stone-game) |
 | [0904-fruit-into-baskets](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0904-fruit-into-baskets) |
@@ -196,6 +197,7 @@
 | [0412-fizz-buzz](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0412-fizz-buzz) |
 | [0495-teemo-attacking](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0498-diagonal-traverse) |
+| [0682-baseball-game](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0682-baseball-game) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1260-shift-2d-grid](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1260-shift-2d-grid) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/3069-distribute-elements-into-two-arrays-i) |
@@ -341,6 +343,7 @@
 | [0155-min-stack](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0155-min-stack) |
 | [0232-implement-queue-using-stacks](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0232-implement-queue-using-stacks) |
 | [0496-next-greater-element-i](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0496-next-greater-element-i) |
+| [0682-baseball-game](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0682-baseball-game) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Monotonic Stack
 |  |
