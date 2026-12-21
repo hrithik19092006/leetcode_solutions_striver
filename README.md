@@ -131,6 +131,7 @@
 | [0435-non-overlapping-intervals](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0435-non-overlapping-intervals) |
 | [0455-assign-cookies](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0455-assign-cookies) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0495-teemo-attacking](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0495-teemo-attacking) |
 | [0496-next-greater-element-i](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0496-next-greater-element-i) |
 | [0498-diagonal-traverse](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0498-diagonal-traverse) |
 | [0523-continuous-subarray-sum](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0523-continuous-subarray-sum) |
@@ -191,6 +192,7 @@
 |  |
 | ------- |
 | [0412-fizz-buzz](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0412-fizz-buzz) |
+| [0495-teemo-attacking](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0495-teemo-attacking) |
 | [0498-diagonal-traverse](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0498-diagonal-traverse) |
 | [0985-sum-of-even-numbers-after-queries](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0985-sum-of-even-numbers-after-queries) |
 | [1260-shift-2d-grid](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1260-shift-2d-grid) |
