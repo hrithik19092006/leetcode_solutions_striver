@@ -308,6 +308,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0079-word-search) |
+| [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
 |  |
@@ -495,10 +496,12 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0102-binary-tree-level-order-traversal) |
+| [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
+| [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Tree
 |  |
@@ -508,4 +511,8 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0102-binary-tree-level-order-traversal) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
