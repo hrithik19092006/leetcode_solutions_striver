@@ -121,6 +121,7 @@
 | [0079-word-search](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0200-number-of-islands](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0200-number-of-islands) |
 | [0209-minimum-size-subarray-sum](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0209-minimum-size-subarray-sum) |
 | [0216-combination-sum-iii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0216-combination-sum-iii) |
 | [0219-contains-duplicate-ii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0219-contains-duplicate-ii) |
@@ -308,6 +309,7 @@
 |  |
 | ------- |
 | [0079-word-search](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Matrix
@@ -316,6 +318,7 @@
 | [0036-valid-sudoku](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0036-valid-sudoku) |
 | [0037-sudoku-solver](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0037-sudoku-solver) |
 | [0079-word-search](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0079-word-search) |
+| [0200-number-of-islands](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0200-number-of-islands) |
 | [0498-diagonal-traverse](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0498-diagonal-traverse) |
 | [0980-unique-paths-iii](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0980-unique-paths-iii) |
 | [1260-shift-2d-grid](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1260-shift-2d-grid) |
@@ -496,11 +499,13 @@
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0102-binary-tree-level-order-traversal) |
+| [0200-number-of-islands](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/0547-number-of-provinces) |
 | [1202-smallest-string-with-swaps](https://github.com/hrithik19092006/leetcode_solutions_striver/tree/master/1202-smallest-string-with-swaps) |
 ## Tree
