@@ -1,17 +1,10 @@
 class Solution {
-    void bfs(int i , vector<vector<int>>& adj , vector<int> & vis){
-        queue<int> q;
-        int start = i;
-        q.push(start);
-        vis[start] =1;
-        while(!q.empty()){
-            int x = q.front();
-            q.pop();
-            for(auto it : adj[x]){
-                if(!vis[it]){
-                    vis[it] =1;
-                    q.push(it);
-                }
+    void dfs(int i , vector<vector<int>>& adj , vector<int> & vis){
+        vis[i] = 1;
+        for(auto it : adj[i]){
+            if(!vis[it]){
+                vis[it] = 1;
+                dfs(it , adj , vis);
             }
         }
     }
@@ -30,7 +23,7 @@ public:
         int count =0 ;
         for(int i = 0 ; i < n ; i++){
             if(!vis[i]){
-                bfs(i , adj , vis);
+                dfs(i , adj , vis);
                 count ++;
             }
         }
